@@ -36,8 +36,8 @@ Frontend Mentor challenges help improve front-end skills by building realistic p
 
 ### Links
 
-- Solution URL: 
-- Live Site URL: 
+- Solution URL: https://github.com/Srushti282005/profile-card-component
+- Live Site URL: https://srushti282005.github.io/profile-card-component/
 
 ---
 

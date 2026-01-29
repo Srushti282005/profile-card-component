@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Profile card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main class="container">
+      <!-- background image -->
+       <img src="./images/bg-pattern-top.svg" alt="" class="top" aria-hidden="true">
+       <img src="./images/bg-pattern-bottom.svg" alt="" class="bottom" aria-hidden="true">
+
+
+       <!-- card -->
+
+       <div class="card">
+
+
+        <!-- header -->
+         <div class="card-header">
+            <img src="./images/bg-pattern-card.svg" alt="" aria-hidden="true">
+         </div>
+         <!-- profile image -->
+         <img class="profile-img" src="./images/image-victor.jpg" alt="Portrait of Victor Crest">
+
+
+         <!-- card body -->
+          <div class="card-body">
+              <div class="name">
+                <h1 class="visually-hidden">User profile card</h1>
+                <h2>Victor Crest <span>26</span></h2>
+                <p class="location">London</p>
+              </div>
+
+              <div class="stats">
+                <div class="stat">
+                  <h3>80K</h3>
+                  <p>Followers</p>
+                </div>
+
+                <div class="stat">
+                  <h3>803K</h3>
+                  <p>Likes</p>
+                </div>
+
+                <div class="stat">
+                  <h3>1.4K</h3>
+                  <p>Photos</p>
+                </div>
+
+              </div>
+          </div>
+       </div>
+  </main>
+
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer">Frontend Mentor</a>. 
+    Coded by <a href="#">Srushti Surana</a>.
+  </div>
+</body>
+</html>
